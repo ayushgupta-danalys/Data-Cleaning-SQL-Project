@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Country,Email,JoinDate,Amount
+101,Anity,28,USA,anity@gmail.com,2024-01-15,350
+102,Smith,NULL,usa,janesmith@yahoo.com,2024/02/20,200
+103,"Bob Johnson",35,UK,bob.johnson@gmail.com,15-03-2024,150
+104,"Yogendra sinha",30,india,yogendras@outlook.com,2024-03-22,NULL
+105,"Charlie Brown",40,Canada,NULL,2024-04-10,400
+106,"Davis john",27,russia,john.davis@gmail.com,2024-04-15,450
+107,Anity,28,USA,anity@gmail.com,2024-01-15,350
+108,"Mike Wilson",thirty,USA,mike.wilson@gmail.com,2024-05-05,200
+109,"Sarah Lee",32,Usa,sarahlee@gmail,2024-05-10,300
+110,"Anna Scott",29,UK,annascott@gmail.com,2024-05-15,250
